@@ -24,7 +24,7 @@ This is where I keep all classes that are ran by buttons on the related Ribbon T
 
 Generally, my preferred structure for a commands library is as follows:
 
-`📂 Commands`
+`📂 Commands
   ↳ 📂 Panel name
     ↳  #️⃣ Cmd_PushButton name
     ↳  #️⃣ Cmd_PulldownButton name
