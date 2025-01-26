@@ -26,14 +26,14 @@ This is where I keep all classes that are ran by buttons on the related Ribbon T
 
 Generally, my preferred structure for a commands library is as follows:
 
-📂Commands\
-|↳-📂Panel name\
-|---↳#️⃣Cmd_PulldownButton name\
-|-------↳#️⃣Cmd_CommandClass1.cs\
-|-------↳#️⃣Cmd_CommandClass2.cs\
-|-------↳#️⃣etc.\
-|↳-📂Panel name\
-|---↳#️⃣ etc.
+📂 Commands\
+>↳📂 Panel name\
+>>↳#️⃣ Cmd_PulldownButton name\
+>>>↳#️⃣ Cmd_CommandClass1.cs\
+>>>↳#️⃣ Cmd_CommandClass2.cs\
+>>>↳#️⃣ etc.\
+>↳ 📂Panel name\
+>>↳#️⃣ etc.
 
 It's completely up to you how you structure your folders - as long as you use consistent Name spaces they will have no impact on how your code is held together as an add-in/application. My recommendation is to structure your folders and classes in a way that emulates your add-in structure when it is viewed in Revit.
 
