@@ -24,14 +24,14 @@ This is where I keep all classes that are ran by buttons on the related Ribbon T
 
 Generally, my preferred structure for a commands library is as follows:
 
-📂 Commands\n
+`📂 Commands`
 
- ↳ 📂 _Panel name_
+ `↳ 📂 _Panel name_`
 
-    ↳  #️⃣ Cmd__PushButton name_
+    `↳  #️⃣ Cmd__PushButton name_`
 
-    ↳  #️⃣ Cmd__PulldownButton name_
+    `↳  #️⃣ Cmd__PulldownButton name_`
 
-        ↳ #️⃣ Cmd_CommandClass.cs
+        `↳ #️⃣ Cmd_CommandClass.cs`
 
-        ↳ #️⃣ Cmd_CommandClass.cs
+        `↳ #️⃣ Cmd_CommandClass.cs`
