@@ -42,6 +42,28 @@ _See: Extension classes_
 
 This folder contains Extension classes, which add additional methods to pre-existing classes in the Revit API. This allows for code that is easier to write and read, and ensures you only use particular methods for particular class instances. This is an optional way to code, and differs from declaring functions that only take arguments.
 
+I typically name Extension classes with the syntax _'Class name_Ext.cs'_. I prefix all extension methods with _'Ext_'_.
+
 ![An example of a geeWiz extension method.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Structure2.jpg)
 
 **Above:** An example of a method which extends the Document class to run a safe deletion.
+
+
+# Forms folder
+
+_See: Forms_
+
+This folder contains Form related files, which support all of the user interfaces contained in geeWiz. I use a combination of Winforms and Wpf as I am still getting the hang of the latter at this point in time. The structure is shown and summarized below.
+
+![The geeWiz forms folder.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Structure3.jpg)
+
+**Above:** The geeWiz Forms folder structure.
+
+Folders and files are as per below:
+* Bases: The raw form classes, generally not used directly
+* Winforms: Classes specific to WinForm based forms
+* Wpf: Xaml/Class files specific to Wpf based forms
+* Custom.cs: The base forms which are called upon in user interfaces
+* FormResult: The class to which I store form related results
+
+Note that there are additional task specific user interfaces in the add-in, which are generally stored under the Document extension methods.
