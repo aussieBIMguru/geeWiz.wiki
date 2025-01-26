@@ -18,3 +18,7 @@ geeWiz is developed on the back of a fantastic set of templates for beginners to
 geeWiz customizes this template much further than where the Nic3Point template begins from, and we also install the '_AdWindows_' package by Nic3Point as well to support some form features (does not ship with the template by default - use Nuget to install if needed).
 
 Instructions to install the Nic3Point Revit templates to Visual Studio and your computer can be found [here](https://github.com/Nice3point/RevitTemplates/wiki).
+
+![The Nic3Point Revit templates.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Nic3Point.jpg)
+
+**Above:** The Nic3Point Revit templates on Roman's github.
