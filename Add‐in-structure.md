@@ -67,3 +67,21 @@ Folders and files are as per below:
 * FormResult: The class to which I store form related results
 
 Note that there are additional task specific user interfaces in the add-in, which are generally stored under the Document extension methods.
+
+
+# General folder
+
+_See: General classes_
+
+This folder contains classes which do not belong to commands, extensions or utilities specifically. These are commonly acting as 'helper classes' which support the functionality of core tools which geeWiz contains.
+
+![The geeWiz general folder.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Structure4.jpg)
+
+**Above:** The geeWiz General folder structure.
+
+Files are as per below:
+* Availability.cs: Classes to handle command availability, generally associated at startup
+* ColouredTabs.cs: A class that handles the colouring of Revit view tabs
+* ErrorSwallower.cs: A class that can suppress warnings during a transaction
+* Globals.cs: A class which holds constant values that the add-in can reference anywhere
+* Warden.cs: A class that intercepts and addresses problematic Revit commands
