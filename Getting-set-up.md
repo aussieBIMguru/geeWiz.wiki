@@ -22,3 +22,25 @@ Instructions to install the Nic3Point Revit templates to Visual Studio and your 
 ![The Nic3Point Revit templates.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Nic3Point.jpg)
 
 **Above:** The Nic3Point Revit templates on Roman's github.
+
+# GitHub Desktop
+I highly recommend setting up a GitHub account and installing [GitHub desktop](https://desktop.github.com/download/). You are welcome from there to fork/clone the geeWiz repository from my page to view, edit and build upon it as you wish. Please read my license terms to ensure you provide appropriate credit where due. If you are comfortable with doing so, you can also work with GitHub directly in Visual Studio - generally best practice when working with other team members.
+
+For solo development, I generally set up my workflow as follows:
+* I keep the source code for my add-in on my local computer
+* When I am finished testing and reviewing my code, I replace my local GitHub desktop contents
+* I push the files to origin, allowing me to return to this point if needed
+
+Whilst this is a bit 'dumb' in practice compared to industry practice, I like that this approach means that if I need it, my GitHub desktop copy is always one version back in case I mess something up (it happens!).
+
+# Coding with a Co-pilot
+There are a variety of AI Co-pilot's you might consider introducing into your development process. Personally, I tend to work with ChatGPT to the side, as I've found 'in session' Co-pilot's can become a bit too persistent/intrusive to my flow - I'm still not used to this, but will likely get there eventually.
+
+Some options if you are interested in this include:
+* [GitHub co-pilot](https://github.com/features/copilot)
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Claude](https://claude.ai/)
+* [ChatGPT](https://chatgpt.com/)
+
+# Ready to roll?
+That's about it in terms of getting set up! There's obviously many more tools you can add to your overall process, but hopefully the above tips help you get started using geeWiz, or your own add-ins that borrow and build upon what it offers. Enjoy!
