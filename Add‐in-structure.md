@@ -20,13 +20,32 @@ Now that we have covered the root level files, we will elaborate on the contents
 
 # Commands folder
 
+_See: Commands_
+
 This is where I keep all classes that are ran by buttons on the related Ribbon Tab in Revit. We bind these commands on Revit startup using the '_Application.cs_' class, and they will remain bound until that Revit session is finished.
 
 Generally, my preferred structure for a commands library is as follows:
 
 📂 Commands\
-↳ 📂 Panel name\
-↳  #️⃣ Cmd_PushButton name\
-↳  #️⃣ Cmd_PulldownButton name\
-↳ #️⃣ Cmd_CommandClass.cs\
-↳ #️⃣ Cmd_CommandClass.cs\
+ ↳ 📂 Panel name\
+    ↳  #️⃣ Cmd_PushButton name\
+        ↳ #️⃣ Cmd_CommandClass.cs\
+    ↳  #️⃣ Cmd_PulldownButton name\
+        ↳ #️⃣ Cmd_CommandClass1.cs\
+        ↳ #️⃣ Cmd_CommandClass2.cs\
+        ↳ #️⃣ etc.\
+ ↳ 📂 Panel name\
+    ↳ #️⃣ etc.\
+
+It's completely up to you how you structure your folders - as long as you use consistent Name spaces they will have no impact on how your code is held together as an add-in/application. My recommendation is to structure your folders and classes in a way that emulates your add-in structure when it is viewed in Revit.
+
+
+# Extensions folder
+
+_See: Extension classes_
+
+This folder contains Extension classes, which add additional methods to pre-existing classes in the Revit API. This allows for code that is easier to write and read, and ensures you only use particular methods for particular class instances. This is an optional way to code, and differs from declaring functions that only take arguments.
+
+![An example of a geeWiz extension method.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Structure2.jpg)
+
+**Above:** An example of a method which extends the Document class to run a safe deletion.
