@@ -1,6 +1,6 @@
 geeWiz is structured based on my developing preferences - it will not necessarily reflect industry or best practices, and some aspects of add-in development for Revit don't really have one anyway, the fun part about C# development is it's _up to you_ how you want to work! Having said that, I will break down the logic of how I structure the add-in in source code below.
 
-Root structure
+# Root structure
 
 ![The geeWiz toolbar structure.](https://github.com/aussieBIMguru/geeWiz/blob/main/Wiki/Images/geeWiz_Structure1.jpg)
 
